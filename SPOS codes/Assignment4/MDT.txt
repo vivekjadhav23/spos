@@ -1,0 +1,10 @@
+INCR &ARG1 &ARG2
+MOVER	#1	#2
+ADD	#1	='1'
+MOVEM	#1	#2
+MEND
+DECR &X &Y &Z
+MOVER	#3	#1
+SUB	#3	='1'
+MOVEM	#3	#2
+MEND
